@@ -7,6 +7,20 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+		<StackPanel x:Name="rb_hazhoz">
+			<ListBox x:Name="lb_teszta" Height="100" d:ItemsSource="{d:SampleData ItemCount=5}"/>
+			<ComboBox x:Name="cbox_pizzameret" Width="120"/>
+			<CheckBox x:Name="cb_sajt" Content="Sajt"/>
+			<CheckBox x:Name="cb_kolbasz" Content="Kolbasz"/>
+			<CheckBox x:Name="cb_Gomba" Content="Gomba"/>
+			<CheckBox x:Name="cb_Kukorica" Content="Kukorica"/>
+			<Label/>
+			<RadioButton x:Name="rb_helyszin" Content="Helyszin" GroupName="atvetel"/>
+			<RadioButton x:Name="rb_hazhoz1" Content="Hazhoz" GroupName="atvetel"/>
+			<Button x:Name="btn_rendel" Content="Megrendel" Click="btn_rendel_Click"/>
+			<TextBlock x:Name="tb_osszesites" TextWrapping="Wrap" Text="" FontSize="16"/>
 
-    </Grid>
+		</StackPanel>
+
+	</Grid>
 </Window>
